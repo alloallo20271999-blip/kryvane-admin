@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 64 64" role="img" aria-label="KRYVANE">
+  <title>KRYVANE</title>
+  <defs>
+    <linearGradient id="kvBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#091C1F" />
+      <stop offset="55%" stop-color="#031012" />
+      <stop offset="100%" stop-color="#010709" />
+    </linearGradient>
+    <linearGradient id="kvBorder" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00EDBA" stop-opacity="0.95" />
+      <stop offset="50%" stop-color="#9EB8B6" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#00997A" stop-opacity="0.9" />
+    </linearGradient>
+    <linearGradient id="kvMetal" x1="15" y1="14" x2="29" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2FBF9" />
+      <stop offset="52%" stop-color="#B5C9C8" />
+      <stop offset="100%" stop-color="#7C9494" />
+    </linearGradient>
+    <linearGradient id="kvCrystal" x1="28" y1="14" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#87FFE0" />
+      <stop offset="48%" stop-color="#00EDBA" />
+      <stop offset="100%" stop-color="#00997A" />
+    </linearGradient>
+  </defs>
+  <polygon points="15,2 49,2 62,15 62,49 49,62 15,62 2,49 2,15" fill="url(#kvBg)" stroke="url(#kvBorder)" stroke-width="2.4" />
+  <polygon points="16,13 26.5,13 26.5,51 16,51" fill="url(#kvMetal)" />
+  <polygon points="39.5,13 50.5,13 35.8,31.6 51,51 39.2,51 27.6,34.4 27.6,29.4" fill="url(#kvCrystal)" />
+  <polygon points="27.6,29.4 39.5,13 43.2,13 31.2,29.8" fill="#D8FFF4" opacity="0.55" />
+</svg>
